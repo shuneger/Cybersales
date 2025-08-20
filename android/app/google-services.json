@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1001447595645",
+    "project_id": "cybersales-mvp",
+    "storage_bucket": "cybersales-mvp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1001447595645:android:0cb0c7ce901d6154829b14",
+        "android_client_info": {
+          "package_name": "com.cybersales.app.cybersales"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAeCmeoNT3r4wEPFC_oHJVwuw1x7pK15C0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

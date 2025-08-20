@@ -1,0 +1,46 @@
+name: cybersales
+description: "School project"
+publish_to: 'none' # Prevents accidental publishing to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  url_launcher: ^6.3.0
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.2   # (última versión estable a la fecha)
+  # Firebase
+  firebase_auth: ^5.1.2
+  firebase_core: ^3.5.0
+  cloud_firestore: ^5.4.4
+
+  # Estado y utilidades
+  flutter_riverpod: ^2.5.1
+  intl: ^0.19.0
+
+  # iOS style icons
+  cupertino_icons: ^1.0.8
+  flutter_native_splash: ^2.4.6
+  flutter_launcher_icons: ^0.14.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Aquí podrás agregar assets en el futuro (imágenes, JSON, etc.)
+  # assets:
+  #   - assets/images/
+  #   - assets/data/
+
+  # Aquí podrás agregar fuentes personalizadas si quieres
+  # fonts:
+  #   - family: CustomFont
+  #     fonts:
+  #       - asset: fonts/CustomFont-Regular.ttf
